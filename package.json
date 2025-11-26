@@ -1,0 +1,18 @@
+{
+  "name": "progress-maker",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "vue": "*",
+    "axios": ">=0.1.0",
+    "lodash": "^3 || ^4",
+    "moment": "latest"
+  },
+  "devDependencies": {
+    "vite": "*",
+    "@vitejs/plugin-vue": ">=1.0.0"
+  }
+}
